@@ -1,3 +1,4 @@
+// YMH219 Cok Dilli Ceviri Uygulamasi
 using System;
 using System.Collections.Generic;
 using System.Drawing;
