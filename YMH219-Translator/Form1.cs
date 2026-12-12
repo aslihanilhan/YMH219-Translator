@@ -1,3 +1,4 @@
+// YMH219 Çok Dilli Sözlük ve Çeviri Uygulaması
 // YMH219 Cok Dilli Ceviri Uygulamasi
 using System;
 using System.Collections.Generic;
